@@ -1,0 +1,25 @@
+# LaTeX auxiliary files
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.idx
+*.ilg
+*.ind
+
+# Error files
+*_Error.txt
+*All_Errors.txt
+
+# OS files
+.DS_Store
+Thumbs.db
