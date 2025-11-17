@@ -31,7 +31,7 @@ Currently contributing to robotics solutions using ROS 2, computer vision (YOLO1
 
 ## Current Projects
 
-### Arise Robotics Competition (Autumn 2024 - Ongoing)
+### Arise Robotics Competition (Autumn 2024 - Spring 2025)
 Designing and programming autonomous robotics solutions for the Arise project competition. Key technologies include:
 - **ROS 2** for robot control and communication
 - **Gazebo** for simulation and testing
