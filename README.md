@@ -8,7 +8,7 @@
 
 ## About Me
 
-I'm a software engineering student at Turku University of Applied Sciences (graduating June 2026), specializing in robotics, data engineering, and cybersecurity. With hands-on experience in threat intelligence and maritime automation systems, I'm passionate about developing intelligent systems that solve real-world problems.
+I'm a software engineering student at Turku University of Applied Sciences (graduating April 2026), specializing in robotics, Health tech, data engineering, and cybersecurity. With hands-on experience in threat intelligence and maritime automation systems, I'm passionate about developing intelligent systems that solve real-world problems.
 
 Currently contributing to robotics solutions using ROS 2, computer vision (YOLO11), and cloud technologies (AWS). I'm open to internship opportunities and collaboration on innovative robotics and data engineering projects.
 
